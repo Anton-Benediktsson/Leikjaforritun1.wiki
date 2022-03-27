@@ -1,1 +1,5 @@
-Welcome to the Leikjaforritun1 wiki!
+[Verkefni 1](https://youtu.be/N_ACF38RBeU)
+
+***
+
+[Verkefni 2](https://youtu.be/1fgAN0OER94)
