@@ -6,6 +6,6 @@
 
 ***
 
-[Verkefni 3](https://youtu.be/BFBx1a3qGdA)
+[Verkefni 3 - Youtube](https://youtu.be/BFBx1a3qGdA)
 
- https://anton-benediktsson.github.io/Leikjaforritun1/
+[Verkefni 3 - Leikur](https://play.unity.com/mg/other/anton-byssuleikur)
