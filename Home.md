@@ -12,6 +12,6 @@
 
 ***
 
-[Verkefni 3 - Youtube](https://youtu.be/2m6_ljCnu7c)
+[Verkefni 4 - Youtube](https://youtu.be/2m6_ljCnu7c)
 
 [Verkefni 3 - Leikur](https://play.unity.com/mg/other/anton-byssuleikur)
