@@ -15,3 +15,9 @@
 [Verkefni 4 - Youtube](https://youtu.be/2m6_ljCnu7c)
 
 [Verkefni 4 - Leikur](https://play.unity.com/mg/other/webgl-builds-191197)
+
+***
+
+[Verkefni 5 - Youtube](https://youtu.be/NcNUsKzQFRg)
+
+[Verkefni 5 - Leikur](https://play.unity.com/mg/other/webgl-builds-191197)
